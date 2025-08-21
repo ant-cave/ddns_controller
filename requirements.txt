@@ -1,0 +1,2 @@
+PyYAML==6.0.2
+tencentcloud-sdk-python-dnspod==3.0.1443

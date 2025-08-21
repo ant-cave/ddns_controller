@@ -1,0 +1,10 @@
+enabled: true
+rootDomain: example.com
+
+records:
+  - type: AAAA
+    name: test.test
+    value: <current_v6>
+    ttl: 600
+      
+  

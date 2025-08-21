@@ -1,0 +1,5 @@
+secretId: yourSecretId
+secretKey: yourSecretKey
+
+# ip检测更新频率 单位：s
+updateInterval: 5
